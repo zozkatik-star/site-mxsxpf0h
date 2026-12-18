@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لوحة التجميع والتوثيق</title>
+<style>
+  html,body{height:100%;margin:0;background:#0e1116;color:#e6edf3;font-family:Tahoma,"Segoe UI",sans-serif;display:flex;align-items:center;justify-content:center}
+  .box{text-align:center;padding:26px}
+  .sp{width:34px;height:34px;border:3px solid #26303c;border-top-color:#3d8bff;border-radius:50%;margin:0 auto 14px;animation:r 1s linear infinite}
+  @keyframes r{to{transform:rotate(360deg)}}
+  a{color:#3d8bff}
+  p{color:#8b98a8;font-size:14px}
+</style>
+<script>
+  // بتحوّل على اللوحة وبتحافظ على ?p= و ?id= لو الرابط جاي من برّه
+  (function () {
+    var q = window.location.search || '';
+    window.location.replace('index.php' + q);
+  })();
+</script>
+</head>
+<body>
+  <div class="box">
+    <div class="sp"></div>
+    <p>جاري فتح اللوحة…</p>
+    <p><a href="index.php">اضغط هنا لو مفتحتش لوحدها</a></p>
+  </div>
+</body>
+</html>
